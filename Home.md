@@ -17,6 +17,9 @@ Welcome to the AlgorithmsDesignTechniquesandAnalysis wiki! I serve as detailed e
 19. 韦恩图解
 
 ---
+[divide and conquer](https://skerritt.blog/divide-and-conquer-algorithms/)
+
+---
 
 Ch14 Randomized  Algs [to be continue.]
 
